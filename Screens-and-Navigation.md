@@ -1,0 +1,69 @@
+**[Main Menu](http://i4.minus.com/ibqE8plQ273I6u.png)**
+
+This is the first screen you land in after the resources have loaded.
+
+* Play/プレイ - This will take you to the song selection screen.
+* Settings/設定 - This will take you to the settings screen.
+* Exit/終了 - This will close the app. (in theory it should, but in some cases you may need to force close it)
+
+**[Settings](http://i3.minus.com/ibfHRlW6MlJqFu.png)**
+
+In this screen, you can set various attributes from the game.
+
+* Song Volume (0-100%)
+* Touch Feedback Volume(0-100%)
+* Global offset (-150 to +150 ms)
+* Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
+
+* Path to beatmaps **This is fixed**
+
+Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
+
+**[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)**
+
+In this screen you can select the song you wish to play, tapping an item will begin a playback of the song in the background.
+
+Buttons:
+
+* Next - This will take you into the actual game screen
+* Back - This will take you back into the Main Menu (selected song is preserved)
+
+**[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)**
+
+This is the main part of the game. It consists of 5 elements:
+
+* The tap zones (9)
+* The score/combo/accuracy popups
+* The rank bar (on top, scaled based on the beatmap's rank_info)
+* The accuracy bar (based on osu!'s) used to keep track of your accuracy overall
+* The Notes. (they spawn from the center and head towards the tap zones)
+
+As soon as you enter this screen, you'll be greeted by a 'Tap to begin!' message.
+
+You can pause the game at any time by pressing the back button.
+
+To un-pause, simply tap the screen again.
+
+**[Results Screen/結果発表](http://i4.minus.com/idwUibV1E1l0J.png)**
+
+The results screen will display accuracy related information, as well as your 'score', 'combo', 'rank' achieved and the amount of each type of hits you had
+The results screen will remain locked for about 5 seconds before allowing you to go back to the song selection screen.
+
+* Score: calculated on hit based on the formulas from [this site](http://decaf.kouhi.me/lovelive/index.php?title=Scoring) basing on the team strength set in the Settings Screen.
+* Score Rank: based on the beatmap definition
+* Largest Combo: displays the largest combo achieved and if you've managed to get a Full Combo, the app will mention it! (it can also recognize fake FC's for those who can't land the first note)
+
+* % Accuracy: Normalized accuracy calculation which uses the values below.
+* Avg. Accuracy: The average accuracy for hits within 50% of the note speed (the BAD- range)
+* Accuracy Range: The average of the notes under the average for the min, the average of the notes above the average for the max
+* Unstable Rating: based on osu!'s formula, it is the standard deviation of all the hits multiplied by 10 - the lower, the better.
+
+* Perfect-Great-Good-Bad-Miss: Counters on each of the types of hits performed throughout the song.
+
+Accuracy | % value 
+---------|----------
+Perfect| 100
+Great | 75
+Good | 50
+Bad | 25
+Miss | 0
