@@ -7,5 +7,7 @@ For initial setup on a local environment, please refer to [This Document](https:
 ## Application related information
 
 [Initial Setup](Initial Setup)
+
 [Navigating the Screens](Screens and Navigation)
+
 [Beatmap Format](Beatmap Format)
