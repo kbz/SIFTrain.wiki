@@ -2,7 +2,7 @@ Whenever you receive a set of beatmap files (.rs) and music files (.mp3/ogg/wav)
 
 place the .rs files under:
 
-_beatmap/datafiles_
+_beatmaps/datafiles_
 
 and the music files under
 
