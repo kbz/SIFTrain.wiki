@@ -13,3 +13,7 @@ For initial setup on a local environment, please refer to [This Document](https:
 [Beatmap Format](Beatmap Format)
 
 [Adding Content](Adding Content)
+
+## Sample Beatmaps
+
+You can download sample beatmaps from my other repository, please refer to [the other wiki](https://github.com/kbz/beatmap-repo/wiki/Using%20the%20Files)
