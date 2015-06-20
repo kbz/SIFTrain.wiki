@@ -100,7 +100,7 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
     {
       "timing_sec": 8.351,
       "effect": 1,
-      "effect_value": 2
+      "effect_value": 2,
       "position": 3
     }
 
@@ -110,7 +110,7 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
     {
       "timing_sec": 8.351,
       "effect": 2,
-      "effect_value": 2
+      "effect_value": 2,
       "position": 3
     }
 
@@ -120,7 +120,7 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
     {
       "timing_sec": 8.351,
       "effect": 4,
-      "effect_value": 4.214
+      "effect_value": 4.214,
       "position": 3
     }
 
@@ -130,7 +130,7 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
     {
       "timing_sec": 8.351,
       "effect": 8,
-      "effect_value": 2
+      "effect_value": 2,
       "position": 3
     }
 
