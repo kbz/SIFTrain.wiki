@@ -3,6 +3,11 @@
 ## Setting up your development environment
 
 For initial setup on a local environment, please refer to [This Document](https://github.com/libgdx/libgdx/wiki/Setting-up-your-Development-Environment-%28Eclipse%2C-Intellij-IDEA%2C-NetBeans%29). Since the implementation uses libgdx, it'd be a good idea setting your local machine first. I recommend using Android Studio (or IntelliJ).
+## Running the application on BlueStacks
+
+You can actually run this app on bluestacks, but getting the beatmaps in place can be tricky if you're not experienced.
+
+[BlueStacks setup](BlueStacks Setup)
 
 ## Application related information
 
