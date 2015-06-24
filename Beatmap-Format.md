@@ -91,7 +91,7 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
     Hold | 0b00000100 | 4 | time in seconds
     Exclamation | 0b00001000 | 8 | 2 
     Simult Start | 0b00010000 | 16 | 
-    Simult End | 0b00010000 | 32 | **not used**
+    Simult End | 0b00100000 | 32 | **not used**
 
 
 * Normal Example:
