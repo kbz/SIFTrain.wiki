@@ -4,7 +4,7 @@
 
 In first place, it means that you can reload any map without having to restart the app every time. In order to take advantage of this, you need to have a partial beatmap. 
 
-<code=json>{
+`{
   "song_name": "Innocence",
   "difficulty": 4,
   "song_info": [
@@ -21,4 +21,4 @@ In first place, it means that you can reload any map without having to restart t
     }
   ],
   "resourceName": "sao_s2_op_expert"
-}</code>
+}`
