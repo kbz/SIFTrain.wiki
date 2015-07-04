@@ -27,23 +27,18 @@ Sample:
       "difficulty": 2,
       "rank_info": [
         {
-          "rank": 5,
           "rank_max": 25775
         },
         {
-          "rank": 4,
           "rank_max": 51551
         },
         {
-          "rank": 3,
           "rank_max": 64439
         },
         {
-          "rank": 2,
           "rank_max": 77327
         },
         {
-          "rank": 1,
           "rank_max": 0
         }
       ],
