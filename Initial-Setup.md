@@ -1,6 +1,6 @@
 When you first install the app, it won't have any beatmap files, or music files loaded.
 
-When you first open the app, you should check in the [Settings](http://i3.minus.com/ibfHRlW6MlJqFu.png) screen where it is expecting you to have the files:
+When you first open the app, you should check in [Settings/Other](http://i2.minus.com/ibPZvG2Nnri8K.png) screen where it is expecting you to have the files:
 
 * Path to beatmaps: /storage/emulated/0/beatmaps
 
