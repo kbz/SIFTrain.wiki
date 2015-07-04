@@ -34,5 +34,4 @@ If a beatmap contains only 'warnings' you will be allowed to commence play, howe
       ]
     }
 
-When loading this map into the game, you'll see the following:
-[Errors](http://i3.minus.com/ibbsaljd67tCfG.png)
+When loading this map into the game, you'll see the following ![errors](http://i3.minus.com/ibfStwL9GMcy7R.png)
