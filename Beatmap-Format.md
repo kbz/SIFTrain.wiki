@@ -2,7 +2,7 @@ The main template is as follows (sample below):
 
 * song_name: UTF-8 encoding, currently works for latin and japanese alphabets (probably chinese too, to some degree)
 * difficulty: numeric 1-4 (1 being the lowest difficulty - easy)
-* rank_info: a list of rank items ^(Optional)
+* rank_info: a list of rank items
 
 Each rank item contains the following info:
 * rank_max: max amount of points required to meet this rank
