@@ -19,8 +19,6 @@ You can actually run this app on bluestacks, but getting the beatmaps in place c
 
 [Adding Content](Adding Content)
 
-[Compatibility with osu!](osu! Compatibility)
-
 [Importing osu! beatmaps](Importing osu! beatmaps)
 
 ## Sample Beatmaps
