@@ -21,6 +21,8 @@ You can actually run this app on bluestacks, but getting the beatmaps in place c
 
 [Importing osu! beatmaps](Importing osu! beatmaps)
 
+[Configuring the offset](Offset Configuration)
+
 ## Sample Beatmaps
 
 You can download sample beatmaps from my other repository, please refer to [the other wiki](https://github.com/kbz/beatmap-repo/wiki/Using%20the%20Files)
