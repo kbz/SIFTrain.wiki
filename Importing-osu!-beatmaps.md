@@ -12,4 +12,4 @@ Unlike SIF Train beatmaps, .osz beatmap files should be placed into `/beatmaps` 
 
 The next time you start the game, it will attempt to reinstall the beatmaps, however, if the game detects that the .rs files already exist for them, the beatmaps won't be re-installed. This procedure is done only to improve loading times.
 
-If you get an updated .osz and want to load it instead of the one you have currently, you have to delete the .rs files associated to that beatmap from `beatmaps/datafiles/` and either restart the app or go to `Settings>Other>Reload Beatmaps`
+If you get an updated .osz and want to load it instead of the one you have currently, you have to delete the .rs files associated to that beatmap from `beatmaps/datafiles/` and either restart the app or perform a hard reload by going into `Settings>Other>Reload Beatmaps`
