@@ -2,7 +2,10 @@ The main template is as follows (sample below):
 
 * song_name: UTF-8 encoding, currently works for latin and japanese alphabets (probably chinese too, to some degree)
 * difficulty: numeric 1-4 (1 being the lowest difficulty - easy)
-* rank_info: a list of rank items (not required anymore, but recommended)
+* difficulty_name: UTF-8 encoded string with the name for your difficulty (not required)
+* music_file: the name of the music file used with this beatmap (will look up for files in the /beatmaps/soundfiles only)
+* lead_in: time in seconds (specifies the lead_in time before the sound file starts playing - doesn't modify timing of the notes as they should be timed to the soundfile)
+* rank_info: a list of rank items (not required anymore, but recommended, needs at least 4 and max 5 entries, can be unordered)
 * song_info: a list of items (currently the game handles only 1 item)
 
 Each rank item contains the following info:
