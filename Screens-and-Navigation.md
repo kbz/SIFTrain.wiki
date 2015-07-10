@@ -9,32 +9,32 @@ This is the first screen you land in after the resources have loaded.
 
 In this screen, you can set various attributes from the game.
 
-1. Volume Settings:
+### Volume Settings:
 * Song Volume
 * Feedback Volume
 * Hint Sounds
 
-* Timing Settings
-** Global Offset (-250 to +250 ms)
-** Input offset (-150 to +150 ms)
+### Timing Settings
+* Global Offset (-250 to +250 ms)
+* Input offset (-150 to +150 ms)
 
-* Scoring Settings
-** Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
+### Scoring Settings
+* Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
 
-* Other
-** Path to beatmaps **This is fixed**
-** Reload Beatmaps
+### Other
+* Path to beatmaps **This is fixed**
+* Reload Beatmaps
 
 Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
 
 **[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)**
 
-In this screen you can select the song you wish to play, tapping an item will begin a playback of the song in the background.
-
+In this screen you can select the song you wish to play.
 Buttons:
 
 * Next - This will take you into the actual game screen
 * Back - This will take you back into the Main Menu (selected song is preserved)
+* Randomize Notes - This will enable randomizing the notes in the beatmap for additional difficulty.
 
 **[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)**
 
