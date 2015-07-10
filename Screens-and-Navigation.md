@@ -9,10 +9,10 @@ This is the first screen you land in after the resources have loaded.
 
 In this screen, you can set various attributes from the game.
 
-* Volume Settings:
-** Song Volume
-** Feedback Volume
-** Hint Sounds
+1. Volume Settings:
+1. Song Volume
+1. Feedback Volume
+1. Hint Sounds
 
 * Timing Settings
 ** Global Offset (-250 to +250 ms)
