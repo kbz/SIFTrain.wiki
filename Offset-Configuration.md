@@ -20,7 +20,7 @@ In order to enjoy of a good sync, you'll need to determine 2 different factors t
 * For example I had -30.42ms to 20.03ms with an average accuracy of -3.11ms. The center would be at -5ms about and after adding my average accuracy, the value would be the center between those 2 values. In this case, I'd compensate it with 4ms. of **POSITIVE** offset.
 13. Go to `Settings>Timing Settings` and update the Input offset by the amount required to turn the center into 0.
 14. Save and Return
-15. Repeat 11-14 until you find the sweet spot 
+15. Repeat 12-15 until you find the sweet spot 
 
 In general, one shouldn't need to change the input offset unless their device is old or unresponsive.
 
