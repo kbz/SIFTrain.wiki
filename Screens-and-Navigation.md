@@ -4,18 +4,26 @@ This is the first screen you land in after the resources have loaded.
 
 * Play/プレイ - This will take you to the song selection screen.
 * Settings/設定 - This will take you to the settings screen.
-* Exit/終了 - This will close the app. (in theory it should, but in some cases you may need to force close it)
 
-**[Settings](http://i3.minus.com/ibfHRlW6MlJqFu.png)**
+**[Settings](http://i2.minus.com/ibPZvG2Nnri8K.png)**
 
 In this screen, you can set various attributes from the game.
 
-* Song Volume (0-100%)
-* Touch Feedback Volume(0-100%)
-* Global offset (-150 to +150 ms)
-* Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
+* Volume Settings:
+** Song Volume
+** Feedback Volume
+** Hint Sounds
 
-* Path to beatmaps **This is fixed**
+* Timing Settings
+** Global Offset (-250 to +250 ms)
+** Input offset (-150 to +150 ms)
+
+* Scoring Settings
+** Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
+
+* Other
+** Path to beatmaps **This is fixed**
+** Reload Beatmaps
 
 Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
 
