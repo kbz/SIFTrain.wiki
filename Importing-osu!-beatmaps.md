@@ -5,7 +5,7 @@ osu! is a free-to-play rhythm game, for more info visit their [home page](https:
 SIF Train supports only mania, I'm not planning on adding support for other mods.
 
 ### How to import the files?
-Unlike SIF Train beatmaps, .osz beatmap files should be placed into `/beatmaps` after which they will be installed to the game:
+Unlike SIF Train beatmaps, .osz beatmap packages or .osu beatmap files should be placed into `/beatmaps` after which they will be installed to the game:
 
 * .osu files will be converted to .rs files and stored in the `/beatmaps/datafiles/` folder
 * music files required by the .osu files will be extracted into the `/beatmaps/soundfiles/`
