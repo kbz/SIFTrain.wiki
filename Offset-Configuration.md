@@ -15,9 +15,18 @@ In order to enjoy of a good sync, you'll need to determine 2 different factors t
 8. Go back to the `Settings>Timing Settings` and update the Global Offset (If negative offset is needed, move the slider to the left side, right otherwise) until you find the equilibrium point. 
 9. Save and Return
 10. Repeat 4-9 until you find the __spot__
-11. After you've set the Global Offset Play a song (It is recommended to play a full song)
-12. In the results screen, check the `Accuracy Range` bounds, and find the center spot.
-12.1. For example I had -30.42ms to 20.03ms. The center would be at -5ms. Now, compensate it with 5ms. of **POSITIVE** offset.
+11. Play a song (It is recommended to play a full song)
+12. In the results screen, check the `Accuracy Range` bounds and the Avg. Accuracy., and find the center spot.
+12.1. For example I had -30.42ms to 20.03ms with an average accuracy of -3.11ms. The center would be at -5ms about and after adding my average accuracy, the value would be the center between those 2 values. In this case, I'd compensate it with 4ms. of **POSITIVE** offset.
 13. Go to `Settings>Timing Settings` and update the Input offset by the amount required to turn the center into 0.
+14. Save and Return
+15. Repeat 11-14 until you find the sweet spot 
 
 In general, one shouldn't need to change the input offset unless their device is old or unresponsive.
+
+## How to identify my sweet spot?
+The sweet spot is easy to identify:
+
+* Your average accuracy should be close to 0.
+* In average, you have more perfects and less goods/bads
+* Your unstable rating should get lower and lower
