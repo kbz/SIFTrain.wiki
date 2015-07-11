@@ -28,6 +28,9 @@ Sample:
     {
       "song_name": "SAMPLE NAME",
       "difficulty": 2,
+      "lead_in":1.0,
+      "difficulty_name":"kb_z's easy",
+      "music_file":"rick_roll.mp3",
       "rank_info": [
         {
           "rank_max": 25775
