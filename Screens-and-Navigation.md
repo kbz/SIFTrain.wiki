@@ -1,27 +1,27 @@
-**[Main Menu](http://i4.minus.com/ibqE8plQ273I6u.png)**
+#[Main Menu](http://i4.minus.com/ibqE8plQ273I6u.png)**
 
 This is the first screen you land in after the resources have loaded.
 
 * Play/プレイ - This will take you to the song selection screen.
 * Settings/設定 - This will take you to the settings screen.
 
-**[Settings](http://i2.minus.com/ibPZvG2Nnri8K.png)**
+#[Settings](http://i2.minus.com/ibPZvG2Nnri8K.png)**
 
 In this screen, you can set various attributes from the game.
 
-### Volume Settings:
+## Volume Settings:
 * Song Volume
 * Feedback Volume
 * Hint Sounds
 
-### Timing Settings
+## Timing Settings
 * Global Offset (-250 to +250 ms)
 * Input offset (-150 to +150 ms)
 
-### Scoring Settings
+## Scoring Settings
 * Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
 
-### Other
+## Other
 * Path to beatmaps **This is fixed**
 * Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen
 * Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen
@@ -35,7 +35,7 @@ Pressing the back button or tapping the 'Return to Main Menu' button will save y
 * Keep Sides mode: Note placement will be randomized within the scope of their original placement, if a note spawned in the 4 left spots, then it will be placed in to the left side into a random spot.
 * Mirrored Keep Sides mode: Notes will be mirrored and then randomized using the algorithm used in keep sides. Mirroring means if a note was placed in a spot in the left side, it will be placed in the right side into the same spot.
 
-**[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)**
+#[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)**
 
 In this screen you can select the song you wish to play.
 Buttons:
@@ -44,7 +44,7 @@ Buttons:
 * Back - This will take you back into the Main Menu (selected song is preserved)
 * Randomize Notes - This will enable randomizing the notes in the beatmap for additional difficulty, the algorithm used can  be specified by going into `Settings > Other > Random Mode`
 
-**[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)**
+#[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)**
 
 This is the main part of the game. It consists of 5 elements:
 
@@ -60,7 +60,7 @@ You can pause the game at any time by pressing the back button.
 
 To un-pause, simply tap the screen again.
 
-**[Results Screen/結果発表](http://i4.minus.com/idwUibV1E1l0J.png)**
+#[Results Screen/結果発表](http://i4.minus.com/idwUibV1E1l0J.png)**
 
 The results screen will display accuracy related information, as well as your 'score', 'combo', 'rank' achieved and the amount of each type of hits you had
 The results screen will remain locked for about 5 seconds before allowing you to go back to the song selection screen.
