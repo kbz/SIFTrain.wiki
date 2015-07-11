@@ -23,9 +23,17 @@ In this screen, you can set various attributes from the game.
 
 ### Other
 * Path to beatmaps **This is fixed**
-* Reload Beatmaps
+* Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen
+* Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen
+* Reload Beatmaps 
 
 Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
+
+### Random Modes:
+* Old mode: Notes during holds, holds and simultaneous notes will not be randomized, all other notes will be placed anywhere at random.
+* New mode: Every note will have it's placement randomized, however notes in quick succession will be placed on opposite sides of the grid, doubles and holds will never appear in the center spot.
+* Keep Sides mode: Note placement will be randomized within the scope of their original placement, if a note spawned in the 4 left spots, then it will be placed in to the left side into a random spot.
+* Mirrored Keep Sides mode: Notes will be mirrored and then randomized using the algorithm used in keep sides. Mirroring means if a note was placed in a spot in the left side, it will be placed in the right side into the same spot.
 
 **[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)**
 
@@ -34,7 +42,7 @@ Buttons:
 
 * Next - This will take you into the actual game screen
 * Back - This will take you back into the Main Menu (selected song is preserved)
-* Randomize Notes - This will enable randomizing the notes in the beatmap for additional difficulty.
+* Randomize Notes - This will enable randomizing the notes in the beatmap for additional difficulty, the algorithm used can  be specified by going into `Settings > Other > Random Mode`
 
 **[Song Screen](http://i2.minus.com/i1SmM4SbI2nRZ.png)**
 
