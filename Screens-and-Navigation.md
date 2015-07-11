@@ -22,7 +22,7 @@ In this screen, you can set various attributes from the game.
 * Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
 
 ## Other
-* Path to beatmaps **This is fixed
+* Path to beatmaps **This is fixed**
 * Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen
 * Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen
 * Reload Beatmaps 
