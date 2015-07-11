@@ -60,7 +60,7 @@ You can pause the game at any time by pressing the back button.
 
 To un-pause, simply tap the screen again.
 
-#[Results Screen/結果発表](http://i4.minus.com/idwUibV1E1l0J.png)**
+#[Results Screen/結果発表](http://i4.minus.com/idwUibV1E1l0J.png)
 
 The results screen will display accuracy related information, as well as your 'score', 'combo', 'rank' achieved and the amount of each type of hits you had
 The results screen will remain locked for about 5 seconds before allowing you to go back to the song selection screen.
