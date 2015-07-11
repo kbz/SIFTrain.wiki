@@ -23,8 +23,8 @@ In this screen, you can set various attributes from the game.
 
 ## Other
 * Path to beatmaps **This is fixed**
-* Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen
-* Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen
+* Sorting Mode - specifies which sorting mode will be used for the songs in the song selection screen (tap to change)
+* Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen (tap to change)
 * Reload Beatmaps 
 
 Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
