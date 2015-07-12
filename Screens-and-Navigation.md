@@ -16,7 +16,7 @@ In this screen, you can set various attributes from the game.
 
 ## Timing Settings
 * Global Offset (-250 to +250 ms)
-* Input offset (-150 to +150 ms)
+* Input offset (-250 to +250 ms)
 
 ## Scoring Settings
 * Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
