@@ -34,6 +34,8 @@ Pressing the back button or tapping the 'Return to Main Menu' button will save y
 * New mode: Every note will have it's placement randomized, however notes in quick succession will be placed on opposite sides of the grid, doubles and holds will never appear in the center spot.
 * Keep Sides mode: Note placement will be randomized within the scope of their original placement, if a note spawned in the 4 left spots, then it will be placed in to the left side into a random spot.
 * Mirrored Keep Sides mode: Notes will be mirrored and then randomized using the algorithm used in keep sides. Mirroring means if a note was placed in a spot in the left side, it will be placed in the right side into the same spot.
+* Simple mode: The mode currently used on EN, everything but holds, notes during holds and doubles, while making sure that quick streams alternate sides.
+* Extreme mode: Randomize everything without restrictions to any spot on the screen (2+ notes can't appear simultaneously on the same spot)
 
 #[Play/プレイ](http://i3.minus.com/ixYOWLMa9tjC6.png)
 
