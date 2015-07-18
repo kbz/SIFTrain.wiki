@@ -17,6 +17,13 @@ In this screen, you can set various attributes from the game.
 ## Timing Settings
 * Global Offset (-250 to +250 ms)
 * Input offset (-250 to +250 ms)
+* Sync Mode (detailed below)
+
+### Sync Mode
+* Default - The one the application currently uses, shouldn't be changed unless you experience performance issues
+* Constant Sync - sync will be constantly updated based on the current position of the song.
+* Initial Sync - the game will attempt to sync in the first 500 ms of a song or 500 ms after the song was unpaused.
+* Disabled - There will be no sync at all.
 
 ## Scoring Settings
 * Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
