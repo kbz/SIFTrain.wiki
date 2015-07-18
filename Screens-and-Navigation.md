@@ -34,7 +34,7 @@ In this screen, you can set various attributes from the game.
 * Random Mode - specifies which randomizing algorithm will be used when selecting 'Randomize Notes' in the song selection screen (tap to change)
 * Reload Beatmaps 
 
-Pressing the back button or tapping the 'Return to Main Menu' button will save your settings and take you back to the Main Menu screen.
+Pressing the back button will cancel your changes and take you back  to the main menu. Tapping 'Save and Return' button will save/apply your settings and take you back to the Main Menu screen.
 
 ### Random Modes:
 * Old mode: Notes during holds, holds and simultaneous notes will not be randomized, all other notes will be placed anywhere at random.
