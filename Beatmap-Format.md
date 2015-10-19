@@ -5,7 +5,7 @@ The main template is as follows (sample below):
 * difficulty_name: UTF-8 encoded string with the name for your difficulty (not required)
 * music_file: the name of the music file used with this beatmap (not required - will look up for files in the /beatmaps/soundfiles only, you can specify the file extension or not, in which case the app will look up for either a .mp3, .wav or .ogg file)
 * lead_in: time in seconds (not required, specifies the lead_in time before the sound file starts playing - doesn't modify timing of the notes as they should be timed to the soundfile, if not specified, the default value is 0s)
-* rank_info: a list of rank items (not required anymore, but recommended. If specified, it needs at least 4 and max 5 entries, can be unordered)
+* ~~rank_info: a list of rank items (not required anymore, but recommended. If specified, it needs at least 4 and max 5 entries, can be unordered)~~
 * song_info: a list of items (currently the game handles only 1 item)
 
 Each rank item contains the following info:
@@ -13,7 +13,7 @@ Each rank item contains the following info:
 
 A song info item contains the following elements:
 
-* notes_speed: in seconds, this represents the time it takes the note to reach the tap zone since it appears on screen
+* ~~notes_speed: in seconds, this represents the time it takes the note to reach the tap zone since it appears on screen~~
 * notes: the list of notes of the beatmap
 
 Each note contains the following information:
