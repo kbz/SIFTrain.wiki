@@ -31,26 +31,8 @@ Sample:
       "lead_in":1.0,
       "difficulty_name":"kb_z's easy",
       "music_file":"rick_roll.mp3",
-      "rank_info": [
-        {
-          "rank_max": 25775
-        },
-        {
-          "rank_max": 51551
-        },
-        {
-          "rank_max": 64439
-        },
-        {
-          "rank_max": 77327
-        },
-        {
-          "rank_max": 0
-        }
-      ],
       "song_info": [
         {
-          "notes_speed": 1.3,
           "notes": [
             {
               "timing_sec": 3.043,
