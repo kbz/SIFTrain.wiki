@@ -81,7 +81,7 @@ Buttons:
 This is the main part of the game. It consists of 5 elements:
 
 * The tap zones (9)
-* The score/combo/accuracy popups
+* The ~~score~~/combo/accuracy popups
 * The rank bar (on top, scaled based on the beatmap's rank_info)
 * The accuracy bar (based on osu!'s) used to keep track of your accuracy overall
 * The Notes. (they spawn from the center and head towards the tap zones)
@@ -97,8 +97,8 @@ To un-pause, simply tap the screen again.
 The results screen will display accuracy related information, as well as your 'score', 'combo', 'rank' achieved and the amount of each type of hits you had
 The results screen will remain locked for about 5 seconds before allowing you to go back to the song selection screen.
 
-* Score: calculated on hit based on the formulas from [this site](http://decaf.kouhi.me/lovelive/index.php?title=Scoring) basing on the team strength set in the Settings Screen.
-* Score Rank: based on the beatmap definition
+* ~~Score: calculated on hit based on the formulas from [this site](http://decaf.kouhi.me/lovelive/index.php?title=Scoring) basing on the team strength set in the Settings Screen.~~(Removed in 2.0)
+* ~~Score Rank: based on the beatmap definition~~(Removed in 2.0)
 * Largest Combo: displays the largest combo achieved and if you've managed to get a Full Combo, the app will mention it! (it can also recognize fake FC's for those who can't land the first note)
 
 * % Accuracy: Normalized accuracy calculation which uses the values below.
