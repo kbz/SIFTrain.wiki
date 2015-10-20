@@ -17,7 +17,30 @@ In this screen, you can set various attributes from the game.
 ## Timing Settings
 * Global Offset (-250 to +250 ms)
 * Input offset (-250 to +250 ms)
+* Approach Rate (0-10) - detailed below
+* Overall Difficulty (0-10) - detailed below
 * Sync Mode (detailed below)
+
+### Approach Rate (AR) and Overall Difficulty (OD)
+
+From the [osu! wiki](http://osu.ppy.sh/wiki/Approach_rate):
+> The Approach Rate is a number (from 0 to 10) that indicates how long circles stay on the screen, from the moment they appear until the time to click on them. Higher approach rates mean that circles will be shown for a shorter period of time, giving you less reaction time to plan ahead when to click on them. Inversely, lower approach rates mean that circles will be shown on the screen for a longer time. This gives gives you more time to react to each circle, but can result in an excessive number of circles on the screen if the AR is too low.
+
+From the [osu! wiki](http://osu.ppy.sh/wiki/Overall_difficulty):
+>The Overall Difficulty is a number (from 0 to 10) that indicates how difficult it is to achieve high accuracy. Since accuracy is important for gaining HP, overall difficulty indirectly influences how hard it is to pass a map. Higher overall difficulties mean a smaller window of time in which one must hit a circle, both in general and terms of getting a 300. Spinners must also be spun more in order to fill up the gauge in time. Note that in some cases, raising the OD can make previously possible spinners impossible.
+
+In SIFTrain terms:
+
+* AR determines the time required for a note to travel from their spawn spot to the hit zone
+* OD determines how hard it is to achieve a 'perfect' hit
+
+| - | 0 | 1 | 2 | 3| 4| 5| 6| 7| 8| 9| 10|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OD | 1800 | 1680 | 1560 | 1440|1320|1200|1050|900|750|600|450|
+| AR - Perfect | 79.5|73.5|67.5|61.5|56.5|49.5|43.5|37.5|31.5|25.5|19.5|
+| AR - Great |139.5|131.5|123.5|115.5|107.5|99.5|91.5|83.5|73.5|67.5| 59.5|
+| AR - Nice |199.5|189.5|179.5|169.5|159.5|149.5|139.5|129.5|119.5|109.5|99.5|
+| AR - Bad |249.5|237.5|225.5|213.5|201.5|189.5|177.5|165.5|153.5|141.5|129.5|
 
 ### Sync Mode
 * Default - The one the application currently uses, shouldn't be changed unless you experience performance issues
@@ -25,7 +48,7 @@ In this screen, you can set various attributes from the game.
 * Initial Sync - the game will attempt to sync in the first 500 ms of a song or 500 ms after the song was unpaused.
 * Disabled - There will be no sync at all.
 
-## Scoring Settings
+## ~~Scoring Settings~~ (Removed in 2.0)
 * Team Strength (0-70000 ^(Uses SIF's algorithm for calculating score), more info [here](http://decaf.kouhi.me/lovelive/index.php?title=Scoring))
 
 ## Other
