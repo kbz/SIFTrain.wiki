@@ -68,9 +68,9 @@ Sample:
 Note Type | Effect Mask | Mask value in decimal | Effect Value
 ----------|-----------|-----------|----------
     Normal | 0b00000001 | 1 | 2
-    Filled | 0b00000010 | 2 | 2
+    Filled | 0b00000010 | 2 | 2 (obsolete as of 2.0)
     Hold | 0b00000100 | 4 | time in seconds
-    Exclamation | 0b00001000 | 8 | 2 
+    Exclamation | 0b00001000 | 8 | 2 (obsolete as of 2.0)
     Simult Start | 0b00010000 | 16 | 
     Simult End | 0b00100000 | 32 | used only by the randomizer
 
