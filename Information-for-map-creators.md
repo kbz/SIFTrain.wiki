@@ -13,7 +13,7 @@ Loading of beatmaps is performed in a 2 phase manner:
 
 By doing this, we load a new beatmap every time the user presses 'Next'. In other words, if any changes were made to the beatmap, the only think you have to do is start a new play of the song, and the changes will be loaded.
 
-## Beatmap validation
+## ~~Beatmap validation~~ (TO BE REVIEWED AFTER 2.0)
 
 Added a validation screen between song selection and the actual game screen, this will allow map creators to know what is wrong with the beatmap they created, by providing visual feedback.
 
