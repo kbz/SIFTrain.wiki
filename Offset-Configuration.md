@@ -25,7 +25,7 @@ In order to enjoy of a good sync, you'll need to determine 2 different factors t
 In general, one shouldn't need to change the input offset unless their device is old or unresponsive.
 
 ## How to identify my sweet spot?
-The sweet spot is easy to identify:
+The sweet spot is easy to identify: (the following values are visible in the results screen)
 
 * Your average accuracy should be close to 0.
 * In average, you have more perfects and less goods/bads
